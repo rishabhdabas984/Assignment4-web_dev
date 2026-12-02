@@ -1,0 +1,97 @@
+body {
+  background-color: #c1c1c1;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif, Helvetica, sans-serif;
+  color: #1f2937;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #000000;
+}
+
+.intro {
+  text-align: center;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+
+.profile-section {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  padding: 6px;
+  border: 3px solid #ffaddf;
+  border-radius: 8px;
+  background-color: #fafafa;
+}
+
+a {
+  color: #4781ff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+
+.lists-section {
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #1e3a8a;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 5px;
+}
+
+ul, ol {
+  line-height: 1.8;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  text-align: center;
+}
+
+caption {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #1e3a8a;
+}
+
+th, td {
+  border: 1px solid #94a3b8;
+  padding: 10px;
+}
+
+th {
+  background-color: #1d4ed8;
+  color: #ffffff;
+}
+
+tr:nth-child(even) {
+  background-color: #f8fafc;
+}
